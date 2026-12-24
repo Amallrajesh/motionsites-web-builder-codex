@@ -1,0 +1,12 @@
+{
+  "name": "@amallrajesh/motionsites-web-builder-codex",
+  "version": "1.0.0",
+  "description": "MotionSites design references, motion recipes and screenshot review for OpenAI Codex.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Amallrajesh/motionsites-web-builder-codex.git"
+  },
+  "files": ["motionsites-build-websites-ui-motion", "NOTICE.md", "UPSTREAM_LICENSE", "CONVERSION-NOTES.md"],
+  "publishConfig": {"registry": "https://npm.pkg.github.com"}
+}
